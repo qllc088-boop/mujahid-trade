@@ -2509,5 +2509,49 @@
         if (list.length > 1 && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(show, 4000);
       })();
     </script>
+
+    <script>
+      (function () {
+        /* Welcome voice — plays ONCE, only for a brand-new visitor on this device.
+           Returning visitors (flag already set) never hear it again. */
+        var KEY = "mtt_welcomed";
+        try { if (localStorage.getItem(KEY)) return; } catch (e) {}
+        var played = false;
+        var audio = new Audio("data:audio/mpeg;base64," + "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");
+        audio.preload = "auto";
+        function markDone() {
+          try { localStorage.setItem(KEY, "1"); } catch (e) {}
+        }
+        function cleanup() {
+          document.removeEventListener("pointerdown", onGesture, true);
+          document.removeEventListener("keydown", onGesture, true);
+          document.removeEventListener("touchstart", onGesture, true);
+        }
+        function play() {
+          if (played) return;
+          played = true;
+          markDone();
+          cleanup();
+          var pr = audio.play();
+          if (pr && pr.catch) pr.catch(function () { /* blocked — flag already set, stays silent */ });
+        }
+        function onGesture() { play(); }
+        /* Try immediately on load (works where autoplay with sound is allowed);
+           if the browser blocks it, play on the visitor's first tap/click/keypress instead. */
+        var attempt = audio.play();
+        if (attempt && attempt.then) {
+          attempt.then(function () { played = true; markDone(); cleanup(); })
+                 .catch(function () {
+                   audio.pause();
+                   try { audio.currentTime = 0; } catch (e) {}
+                   document.addEventListener("pointerdown", onGesture, true);
+                   document.addEventListener("keydown", onGesture, true);
+                   document.addEventListener("touchstart", onGesture, true);
+                 });
+        } else {
+          played = true; markDone();
+        }
+      })();
+    </script>
   </body>
 </html>
