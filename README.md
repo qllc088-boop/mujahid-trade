@@ -1,11 +1,23 @@
-# Mujahid Trade
+# MUJAHID BUSINESS SOLUTIONS (SMC-PRIVATE) LIMITED
 
-Company website: https://qllc088-boop.github.io/mujahid-trade/
+General Trading, Import & Export, Wholesale & Retail - Punjab, Pakistan.
 
-## Our free tools
+Live website: https://qllc088-boop.github.io/mujahid-trade/
 
-[ToolSphere — Free Online Tools](https://toolsphere.site/) — passport photo maker, PDF tools, calculators and AI master prompts.
+## Services
 
-[JNP Laptop — Buy & Sell Laptops in UAE](https://jnplaptop.shop)
+- General Trading
+- Import & Export
+- Wholesale & Retail
 
-<!-- deployment refresh -->
+## Contact
+
+- Director: Muhammad Mujahid
+- Phone / WhatsApp: +92 306 9192293
+- Email: qllc088@gmail.com
+- Location: Punjab, Pakistan
+
+## Our Other Websites
+
+- [ToolSphere - Free Online Tools](https://toolsphere.site/)
+- [JNP Laptop - Buy & Sell Laptops in UAE](https://jnplaptop.shop)
